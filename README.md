@@ -24,6 +24,10 @@ I use this project to teach data science.
 
 Step 8 trains 81 models to find the best settings, so it can take a long time.
 
+## AI help
+
+I wrote this project with help from AI.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
