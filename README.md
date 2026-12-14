@@ -1,6 +1,8 @@
 # Airbnb Price Prediction
 
-A step-by-step data science course in Python, using New York City Airbnb listings. It goes from opening a dataset to predicting the price of a new listing.
+A step-by-step data science project in Python, using New York City Airbnb listings. It goes from opening a dataset to predicting the price of a new listing.
+
+I use this project to teach data science.
 
 | Step | Script |
 |---|---|
